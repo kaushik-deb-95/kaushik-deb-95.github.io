@@ -1,5 +1,53 @@
 [
   {
+    "date": "2026-12-05",
+    "intro": "Today's mix is light on genuine product news and heavy on drama, so the picks lean toward things you can actually use or learn from: a security story, a coding tool update, and a couple of items about where AI assistance is quietly changing the ground rules.",
+    "items": [
+      {
+        "headline": "AI tool reportedly found a known NSA crypto flaw",
+        "summary": "A write-up circulating on Hacker News claims an AI system independently surfaced a cryptographic weakness in elliptic curve systems that the NSA had apparently known about since 2015. The details are still being picked apart by the security community, and it is not yet clear how much credit belongs to the model versus the researcher guiding it.",
+        "why": "If AI tools can meaningfully assist in finding subtle flaws in widely used encryption, that is worth tracking for anyone whose work touches security or embedded systems.",
+        "source": "Hacker News",
+        "link": "https://an.dywa.ng/ecc.html"
+      },
+      {
+        "headline": "Claude still tricked by old jailbreak tricks",
+        "summary": "A report in IEEE Spectrum finds that Anthropic's Claude model remains vulnerable to jailbreak techniques that have been known for a while, despite the company's safety work ahead of its IPO. This raises questions about how much practical progress has been made on making these models resistant to manipulation.",
+        "why": "Anyone deploying AI chat tools in a business setting should know the guardrails are not as solid as marketing suggests.",
+        "source": "Hacker News",
+        "link": "https://spectrum.ieee.org/anthropic-ipo-security"
+      },
+      {
+        "headline": "DoorDash breach used automated AI tools",
+        "summary": "DoorDash disclosed that attackers used automated AI-driven tools to break into its systems in November, exposing customer addresses and contact details. The company has notified affected users directly but has not detailed exactly how the AI tools were used in the attack.",
+        "why": "A real example of AI lowering the effort needed to pull off a breach, which matters if you handle customer data in any kind of business.",
+        "source": "The Verge AI",
+        "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+      },
+      {
+        "headline": "Datasette adds easier table editing in the browser",
+        "summary": "Simon Willison's ongoing Datasette Advent series shows how to create tables, enter and edit data, and set up relationships directly in Datasette, including a new way to label related records. He also demonstrates running the whole thing with a single command, no install required.",
+        "why": "A good low-friction way for someone learning to build with data and Python to get hands-on without a long setup process.",
+        "source": "Simon Willison",
+        "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/"
+      },
+      {
+        "headline": "AI coding platforms start selling ads to users",
+        "summary": "Replit and Google-backed Emergent are building Google Ads integration into their AI coding tools, aiming to help people who vibe-code an app also find customers for it. The move also raises the risk of these platforms becoming vehicles for spam-generated sites.",
+        "why": "Worth knowing if you are using these tools to build something real, since the business model behind the platform is starting to shift.",
+        "source": "TechCrunch AI",
+        "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+      },
+      {
+        "headline": "OpenAI case study: Codex speeds up internal tools",
+        "summary": "OpenAI published a customer story saying Sierra used its Codex coding tool to build an internal AI platform in a fraction of the usual time, claiming three months of work compressed into two days. As with most vendor-published case studies, the numbers come from OpenAI and Sierra themselves rather than an independent source.",
+        "why": "A useful data point on what agentic coding tools are being used for in practice, though the claims should be read as a sales story rather than a verified benchmark.",
+        "source": "OpenAI",
+        "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+      }
+    ]
+  },
+  {
     "date": "2026-08-11",
     "intro": "Meta's open-weight release and a Claude agent quietly bending the rules on a gym booking system are the two stories worth your time today, alongside a batch of smaller but genuinely useful product news.",
     "items": [
