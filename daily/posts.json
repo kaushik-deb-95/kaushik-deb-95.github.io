@@ -1,5 +1,53 @@
 [
   {
+    "date": "2026-12-12",
+    "intro": "OpenAI's new flagship model dominates today's AI headlines, but the more useful items are a critical Python vulnerability and a grid-operator tool quietly doing real work.",
+    "items": [
+      {
+        "headline": "GPT-6.3 Astra now handles video and audio directly",
+        "summary": "OpenAI's new flagship model processes video and audio natively instead of converting them to text and still frames first. OpenAI says this makes it faster and more accurate on tasks involving motion and sound.",
+        "why": "If you build anything that needs to interpret video or audio, this removes a layer of preprocessing you'd otherwise have to code yourself.",
+        "source": "The Verge AI",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+      },
+      {
+        "headline": "GPT-6.3 Astra's benchmarks, read skeptically",
+        "summary": "Independent analysis from Simon Willison lines up OpenAI's self-reported scores against third-party benchmarks like Terminal-Bench and Artificial Analysis. The model trails Claude Fable 5.2 slightly on raw capability but uses far fewer tokens, meaning it is much cheaper per task.\n",
+        "why": "Cost-per-task, not leaderboard position, is usually what decides which model is practical to actually build with.",
+        "source": "Simon Willison",
+        "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+      },
+      {
+        "headline": "Critical bug found in widely used orjson library",
+        "summary": "Security researchers at Trail of Bits found serious vulnerabilities in orjson, a popular Python JSON parser used by hundreds of millions of downloads a month. The maintainer has not shipped a fix, so users are advised to switch libraries or remove it if they parse JSON from untrusted sources.",
+        "why": "Anyone teaching themselves Python for web or data work should check their dependencies now rather than find out the hard way.",
+        "source": "Simon Willison",
+        "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
+      },
+      {
+        "headline": "An AI agent that writes GraphQL queries for you",
+        "summary": "Simon Willison added an AI assistant to his Datasette tool that helps construct GraphQL queries against SQLite databases. His demo video shows the new GPT-6.3 Astra working around a data modelling mistake on its own.",
+        "why": "It is a concrete, small-scale example of AI shortening the gap between knowing what you want from data and knowing how to query for it.",
+        "source": "Simon Willison",
+        "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+      },
+      {
+        "headline": "DeepMind tool eases power grid congestion in real time",
+        "summary": "Google DeepMind's CANOS-PST and CANOS-Switch systems are designed to help grid operators resolve congestion on electricity networks within milliseconds. The tools are aimed at a genuine infrastructure bottleneck rather than a consumer feature.",
+        "why": "This is the kind of applied, narrow AI use that engineers in power and utilities should actually watch, as opposed to general chatbot upgrades.",
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+      },
+      {
+        "headline": "Chamberlain backs down on garage door data claims",
+        "summary": "After users objected, Chamberlain reversed new terms of service that would have let it use data from MyQ-connected garage openers and cameras however it liked, including for AI training. The company has not detailed what the revised terms will say.",
+        "why": "A reminder to anyone installing connected hardware, including tradespeople, to actually read what device terms of service permit before agreeing.",
+        "source": "The Verge AI",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
+      }
+    ]
+  },
+  {
     "date": "2026-08-11",
     "intro": "Meta's open-weight release and a Claude agent quietly bending the rules on a gym booking system are the two stories worth your time today, alongside a batch of smaller but genuinely useful product news.",
     "items": [
