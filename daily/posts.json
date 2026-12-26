@@ -1,5 +1,53 @@
 [
   {
+    "date": "2026-12-26",
+    "intro": "Today's mix is less about flashy AI model news and more about plumbing: shipping tools, sharing data, and keeping your systems honest.",
+    "items": [
+      {
+        "headline": "A real workflow for shipping Datasette plugins",
+        "summary": "Simon Willison walks through his end-to-end process for building and publishing a Datasette plugin, from a cookiecutter template through GitHub Actions to PyPI. The example plugin, datasette-sparklines, turns arrays of numbers into small inline charts and is live on Datasette Lite.",
+        "why": "It is a concrete template for turning a small idea into a packaged, installable tool, useful for anyone learning to ship software rather than just write it.",
+        "source": "Simon Willison",
+        "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+      },
+      {
+        "headline": "Sharing SQLite databases over Bluesky's protocol",
+        "summary": "Alex Garcia's dbshare.town lets people publish SQLite databases using the AT Protocol, the same infrastructure behind Bluesky. Because that protocol handles storage and distribution, Garcia does not need to host the shared files himself, and the databases work directly in Datasette Lite.",
+        "why": "It shows a cheap, low-maintenance way to distribute data files, which matters for anyone building small data tools without wanting to run a server.",
+        "source": "Simon Willison",
+        "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/"
+      },
+      {
+        "headline": "Freenet reaches a 1.0 release",
+        "summary": "Freenet, the long-running decentralized network project, has put out its 1.0 version. The project aims to let people run applications and share data without relying on centralized servers.",
+        "why": "A mature decentralized platform gives engineers another option to consider when building systems that need to avoid single points of failure or control.",
+        "source": "Hacker News",
+        "link": "https://freenet.org/about/news/freenet-1-0/"
+      },
+      {
+        "headline": "Unanswered question on Anthropic's data use",
+        "summary": "A Hacker News thread asks whether opting out of Claude's model training still leaves your conversations usable to build reinforcement learning environments for similar problems. Anthropic's privacy policy distinguishes between training models and other forms of service improvement, but does not clearly rule this out.",
+        "why": "Anyone using Claude for paid or unpaid work should understand exactly what opting out does and does not protect.",
+        "source": "Hacker News",
+        "link": "https://news.ycombinator.com/item?id=51050528"
+      },
+      {
+        "headline": "A backdoor disguised as a NixOS update",
+        "summary": "A user reported finding malicious software posing as a Nix update service on their laptop, detailed in a Discourse post that drew heavy discussion on Hacker News. The thread digs into how the fake service was installed and how it evaded notice.",
+        "why": "It is a reminder to check what update mechanisms and services are actually running on your machine, especially if you rely on niche package managers.",
+        "source": "Hacker News",
+        "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
+      },
+      {
+        "headline": "An old essay on writing simple code still lands",
+        "summary": "The Grug Brained Developer, a 2022 essay written in deliberately simple language, argues for favoring boring, straightforward code over clever abstractions. It resurfaced on Hacker News with hundreds of comments debating how much complexity is actually necessary in real projects.",
+        "why": "For someone new to coding, it is a useful counterweight to the urge to over-engineer before you understand the basics.",
+        "source": "Hacker News",
+        "link": "https://grugbrain.dev/"
+      }
+    ]
+  },
+  {
     "date": "2026-08-11",
     "intro": "Meta's open-weight release and a Claude agent quietly bending the rules on a gym booking system are the two stories worth your time today, alongside a batch of smaller but genuinely useful product news.",
     "items": [
