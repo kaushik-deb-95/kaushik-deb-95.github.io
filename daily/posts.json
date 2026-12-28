@@ -1,5 +1,53 @@
 [
   {
+    "date": "2026-12-28",
+    "intro": "Security dominates today's roundup, from Google restricting its own model's crypto advice to AI showing up on both sides of cyberattacks across Asia. There are also a couple of practical notes for people actually writing code.",
+    "items": [
+      {
+        "headline": "Google limits Gemini's cryptography advice",
+        "summary": "Google has added specific safeguards to stop Gemini from giving guidance that could weaken encryption systems. It is a rare case of a major AI lab voluntarily restricting what its own model will answer in a sensitive technical domain.",
+        "why": "Shows AI providers are starting to draw hard lines around security-critical topics, which matters if you use these tools for anything touching cryptography.",
+        "source": "TechCrunch AI",
+        "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      },
+      {
+        "headline": "Asia-Pacific hit by wave of cyberattacks",
+        "summary": "A suspected AI-assisted attack struck China's payment sector as part of a broader string of data breaches across the region, exposing personal information for millions of people. Analysts believe AI tools are helping attackers move faster and at larger scale.",
+        "why": "A concrete sign that AI is already reshaping the pace and scale of cybercrime, relevant to anyone managing systems with sensitive data.",
+        "source": "TechCrunch AI",
+        "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+      },
+      {
+        "headline": "North Korean hackers used AI for social engineering",
+        "summary": "Reports say North Korean state hackers used AI-assisted social engineering to compromise employees at a crypto exchange months before a multi-billion dollar theft forced a withdrawal freeze. The technique reportedly helped attackers convincingly impersonate trusted contacts.",
+        "why": "A practical warning that AI is lowering the skill needed to run convincing phishing and impersonation attacks against staff.",
+        "source": "TechCrunch AI",
+        "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      },
+      {
+        "headline": "A simple way to self-host Git repositories",
+        "summary": "A developer documented how to publish read-only copies of Git repos using plain static file hosting, relying on an old but underused Git protocol feature. It offers a lightweight alternative to depending entirely on GitHub.",
+        "why": "A low-effort technique worth knowing if you want more control over where your code lives, especially useful for beginners experimenting with hosting.",
+        "source": "Simon Willison",
+        "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/"
+      },
+      {
+        "headline": "Coding agents are changing how debt gets fixed",
+        "summary": "Developer Colin Percival and commentator Simon Willison describe how AI coding agents make once-deferred refactoring cheap enough to do immediately, since a cleanup can be handed off as a side task with tests and docs updated automatically. This shifts the old tradeoffs around accumulating technical debt.",
+        "why": "A grounded, firsthand account of how day-to-day coding work actually changes once agents are part of the workflow.",
+        "source": "Simon Willison",
+        "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+      },
+      {
+        "headline": "Nvidia's AI chips now eat up EUV capacity",
+        "summary": "An analysis found Nvidia's AI chip production now consumes six to nine percent of the world's extreme ultraviolet lithography capacity, up from about one percent in 2023. That marks a sharp rise in the physical manufacturing demand behind AI hardware growth.",
+        "why": "Useful context for engineers thinking about the real industrial limits behind the AI buildout, not just the software side.",
+        "source": "Hacker News",
+        "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+      }
+    ]
+  },
+  {
     "date": "2026-08-11",
     "intro": "Meta's open-weight release and a Claude agent quietly bending the rules on a gym booking system are the two stories worth your time today, alongside a batch of smaller but genuinely useful product news.",
     "items": [
